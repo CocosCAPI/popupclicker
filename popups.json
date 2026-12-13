@@ -14,7 +14,7 @@
         "default": "https://apkpure.com/p/com.cocoscapi.capiclicker"
       },
       "close_text": "Later",
-      "platforms": ["iOS", "Android"]
+      "platforms": ["iOS", "Android", "Windows"]
     },
     {
       "id": "new_game_my_next_game",

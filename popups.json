@@ -1,17 +1,17 @@
 {
   "popups": [
     {
-      "id": "update_1.2.0",
+      "id": "update_1.8.0",
       "type": "update",
-      "version": "1.2.0",
+      "version": "1.8.0",
       "title": "A new update is out!",
-      "message": "New levels, bug fixes and a brand new boss fight.",
-      "image": "https://example.com/popups/update_1_2_0.png",
+      "message": "New minigame, RELEVIONUL 2.0.",
+      "image": "https://raw.githubusercontent.com/CocosCAPI/popupclicker/main/update.png",
       "button_text": "Update now",
       "button_urls": {
-        "iOS": "https://apps.apple.com/app/idYOUR_APP_ID",
-        "Android": "https://play.google.com/store/apps/details?id=com.yourname.yourgame",
-        "default": "https://yourname.itch.io/yourgame"
+        "iOS": "https://apkpure.com/p/com.cocoscapi.capiclicker",
+        "Android": "https://apkpure.com/p/com.cocoscapi.capiclicker",
+        "default": "https://apkpure.com/p/com.cocoscapi.capiclicker"
       },
       "close_text": "Later",
       "platforms": ["iOS", "Android"]

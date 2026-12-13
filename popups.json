@@ -1,0 +1,35 @@
+{
+  "popups": [
+    {
+      "id": "update_1.2.0",
+      "type": "update",
+      "version": "1.2.0",
+      "title": "A new update is out!",
+      "message": "New levels, bug fixes and a brand new boss fight.",
+      "image": "https://example.com/popups/update_1_2_0.png",
+      "button_text": "Update now",
+      "button_urls": {
+        "iOS": "https://apps.apple.com/app/idYOUR_APP_ID",
+        "Android": "https://play.google.com/store/apps/details?id=com.yourname.yourgame",
+        "default": "https://yourname.itch.io/yourgame"
+      },
+      "close_text": "Later",
+      "platforms": ["iOS", "Android"]
+    },
+    {
+      "id": "new_game_my_next_game",
+      "type": "new_game",
+      "title": "My new game is out!",
+      "message": "Go check it out, it's free to play.",
+      "label": "NEW GAME",
+      "image": "https://example.com/popups/new_game.png",
+      "button_text": "Get it now",
+      "button_urls": {
+        "iOS": "https://apps.apple.com/app/idOTHER_APP_ID",
+        "Android": "https://play.google.com/store/apps/details?id=com.yourname.newgame",
+        "default": "https://store.steampowered.com/app/000000"
+      },
+      "expires": "2027-03-01"
+    }
+  ]
+}
